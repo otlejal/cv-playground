@@ -1,0 +1,5 @@
+__pycache__/
+models/
+screenshots/
+*.part
+config.json
