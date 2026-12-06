@@ -23,6 +23,9 @@
 
 Нужен Python 3.10–3.13 (проверялось на 3.13).
 
+> Если системным Python стал 3.14, `run.bat` сам вызывает `py -3.13`, поэтому
+> продолжает работать. При ручном запуске используй `py -3.13 cv_playground.py`.
+
 ```bat
 cd cv_playground
 python -m pip install -r requirements.txt
